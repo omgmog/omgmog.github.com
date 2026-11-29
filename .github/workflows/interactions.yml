@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 4 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: Ignore the caches and refetch webmentions, Mastodon replies and GitHub comments
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -43,25 +48,52 @@ jobs:
             exit 1
           fi
           echo "hash=$(sha256sum /tmp/morris-index.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          # weekly refresh so bridgeless Mastodon replies get picked up
+          echo "week=$(date +%G-W%V)" >> "$GITHUB_OUTPUT"
 
       - name: Restore webmentions cache
         id: wm-cache
         uses: actions/cache@v5
         with:
           path: _data/webmentions.json
-          key: webmentions-${{ steps.morris-index.outputs.hash }}-${{ hashFiles('scripts/fetch_webmentions.rb', 'scripts/minimise_webmentions.rb', '_plugins/webmention_policy.rb') }}
+          key: webmentions-${{ steps.morris-index.outputs.week }}-${{ steps.morris-index.outputs.hash }}-${{ hashFiles('scripts/fetch_webmentions.rb', 'scripts/fetch_mastodon_replies.rb', 'scripts/minimise_webmentions.rb', '_plugins/webmention_policy.rb') }}
 
+      # The cache is saved after the steps below, so a hit already holds
+      # fully processed data.
       - name: Fetch webmentions from Morris
-        if: steps.wm-cache.outputs.cache-hit != 'true'
+        if: steps.wm-cache.outputs.cache-hit != 'true' || inputs.force
         run: bundle exec ruby scripts/fetch_webmentions.rb
 
       - name: Fill in Mastodon replies missing a webmention
+        if: steps.wm-cache.outputs.cache-hit != 'true' || inputs.force
         run: bundle exec ruby scripts/fetch_mastodon_replies.rb
 
       - name: Drop personal data we don't display
+        if: steps.wm-cache.outputs.cache-hit != 'true' || inputs.force
         run: bundle exec ruby scripts/minimise_webmentions.rb
 
+      - name: Fingerprint GitHub issues
+        id: gh-index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # issue number/state/updated_at/comment count, plus the newest comment edit
+          {
+            gh api --paginate "repos/omgmog/omgmog.github.com/issues?state=all&per_page=100" \
+              --jq '.[] | [.number, .state, .updated_at, .comments] | @tsv'
+            gh api "repos/omgmog/omgmog.github.com/issues/comments?sort=updated&direction=desc&per_page=1" \
+              --jq '.[0].updated_at'
+          } | sha256sum | cut -d' ' -f1 | sed 's/^/hash=/' >> "$GITHUB_OUTPUT"
+
+      - name: Restore GitHub comments cache
+        id: gh-cache
+        uses: actions/cache@v5
+        with:
+          path: _data/github_comments.json
+          key: github-comments-${{ steps.gh-index.outputs.hash }}-${{ hashFiles('scripts/fetch_github_comments.rb') }}
+
       - name: Fetch GitHub comments
+        if: steps.gh-cache.outputs.cache-hit != 'true' || inputs.force
         run: bundle exec ruby scripts/fetch_github_comments.rb
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
