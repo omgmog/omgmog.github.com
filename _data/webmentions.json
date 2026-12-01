@@ -5911,5 +5911,104 @@
       "_pulled": true,
       "_author_key": "2f238966abb4dc5a"
     }
+  ],
+  "/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/": [
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Max Glenister",
+        "url": "https://social.omgmog.net/profile/max"
+      },
+      "url": "https://social.omgmog.net/2026/lastfms-api-goes-behind-a-pro-subscription",
+      "published": "2026-12-01T10:34:17+00:00",
+      "published_ts": 1796121257,
+      "wm-received": "2026-12-01T10:34:20Z",
+      "wm-id": 2059268,
+      "wm-source": "https://social.omgmog.net/2026/lastfms-api-goes-behind-a-pro-subscription",
+      "wm-target": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-protocol": "webmention",
+      "syndication": [
+        "https://indieweb.social/@omgmog/117710602758521964"
+      ],
+      "content": {
+        "html": "<p>Last.fm's API goes behind a Pro subscription from today, including the call my /now page used for its now playing card. I've replaced it with a small service that polls Spotify instead, and deleted my Last.fm account after 20 years.</p>\n\n<p><a href=\"https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/\" class=\"u-mention-of\">https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/</a> <a href=\"https://social.omgmog.net/tag/lastfm\" class=\"p-category\">#lastfm</a> <a href=\"https://social.omgmog.net/tag/indieweb\" class=\"p-category\">#indieweb</a></p>",
+        "text": "Last.fm's API goes behind a Pro subscription from today, including the call my /now page used for its now playing card. I've replaced it with a small service that polls Spotify instead, and deleted my Last.fm account after 20 years.\n\nhttps://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/ #lastfm #indieweb"
+      },
+      "mention-of": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-property": "mention-of",
+      "wm-private": false,
+      "sort_date": "2026-12-01T10:34:17+00:00",
+      "_author_key": "c9c9fba9ad06aea2",
+      "_own": true
+    },
+    {
+      "type": "entry",
+      "url": "https://indieweb.social/@omgmog/117710602758521964#favorited-by-109822928598966967",
+      "published": null,
+      "wm-received": "2026-12-01T10:55:27Z",
+      "wm-id": 2059271,
+      "wm-source": "https://brid.gy/like/mastodon/@omgmog@indieweb.social/117710602758521964/109822928598966967",
+      "wm-target": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-property": "like-of",
+      "wm-private": false,
+      "sort_date": "2026-12-01T10:55:27Z",
+      "_author_key": "397e78660c9c839c"
+    },
+    {
+      "type": "entry",
+      "url": "https://indieweb.social/@omgmog/117710602758521964#favorited-by-111335228917281008",
+      "published": null,
+      "wm-received": "2026-12-01T10:55:39Z",
+      "wm-id": 2059272,
+      "wm-source": "https://brid.gy/like/mastodon/@omgmog@indieweb.social/117710602758521964/111335228917281008",
+      "wm-target": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-property": "like-of",
+      "wm-private": false,
+      "sort_date": "2026-12-01T10:55:39Z",
+      "_author_key": "8780d58a694795eb"
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Michael Harley",
+        "url": "https://michaelharley.net"
+      },
+      "url": "https://michaelharley.net/links/2026/12/01/last-fms-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "published": "2026-12-01T05:57:49-05:00",
+      "published_ts": 1796122669,
+      "wm-received": "2026-12-01T11:17:03Z",
+      "wm-id": 2059277,
+      "wm-source": "https://michaelharley.net/links/2026/12/01/last-fms-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-target": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-protocol": "webmention",
+      "name": "Last.fm's API rug pull, and the now-playing service I built instead",
+      "content": {
+        "html": "<p>Bummer. I started self-hosting my music scrobbles back in July with <a href=\"https://koito.io\">Koito</a>, which has driven my <a href=\"https://michaelharley.net/listening/\">/listen</a> page since.</p>",
+        "text": "Bummer. I started self-hosting my music scrobbles back in July with Koito, which has driven my /listen page since."
+      },
+      "repost-of": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-property": "repost-of",
+      "wm-private": false,
+      "rels": {
+        "canonical": "https://michaelharley.net/links/2026/12/01/last-fms-api-rug-pull-and-the-now-playing-service-i-built-instead/"
+      },
+      "sort_date": "2026-12-01T05:57:49-05:00",
+      "_author_key": "f4419624e066694c"
+    },
+    {
+      "type": "entry",
+      "url": "https://idallas.com/@dallas/posts/omgmog-i-didnt-know-about-this-change",
+      "published": "2026-12-02T16:24:15+00:00",
+      "wm-received": "2026-12-02T16:32:43Z",
+      "wm-id": 2059598,
+      "wm-source": "https://brid.gy/comment/mastodon/@omgmog@indieweb.social/117710602758521964/117717641208247412",
+      "wm-target": "https://blog.omgmog.net/post/lastfm-api-rug-pull-and-the-now-playing-service-i-built-instead/",
+      "wm-property": "in-reply-to",
+      "wm-private": false,
+      "sort_date": "2026-12-02T16:24:15+00:00",
+      "_author_key": "e3da871b7c7d7d08"
+    }
   ]
 }
