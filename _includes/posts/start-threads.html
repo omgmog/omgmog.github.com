@@ -1,0 +1,23 @@
+<div markdown="0">
+<ul class="thread-grid thread-grid--2" role="list">
+{% for entry in site.data.categories %}
+  {% assign key = entry[0] %}
+  {% assign cat = entry[1] %}
+  {% assign count = site.posts | concat: site.lwal | concat: site.cardboctober | where: "category", key | size %}
+  <li>
+    <article class="card card--flat-sm" style="--cat: {{ cat.line | default: cat.colour }}">
+      <header class="card__head">
+        <span class="badge badge--lg" style="--badge-bg: {{ cat.colour }}; --badge-ink: {{ cat.ink }}">
+          <svg aria-hidden="true"><use href="#icon-cat-{{ key }}"/></svg>
+        </span>
+        <div class="card__head-text">
+          <h3 class="card__title"><a href="/category/{{ key }}/">{{ cat.name }}</a></h3>
+          <span class="meta">{{ count }} post{% unless count == 1 %}s{% endunless %}</span>
+        </div>
+      </header>
+      <p class="card__summary">{{ cat.description }}</p>
+    </article>
+  </li>
+{% endfor %}
+</ul>
+</div>
