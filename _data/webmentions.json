@@ -6010,5 +6010,100 @@
       "sort_date": "2026-12-02T16:24:15+00:00",
       "_author_key": "e3da871b7c7d7d08"
     }
+  ],
+  "/post/redesigning-the-blog-around-how-people-arrive/": [
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Max Glenister",
+        "url": "https://social.omgmog.net/profile/max"
+      },
+      "url": "https://social.omgmog.net/2026/ive-finished-unifying-the-design-of-my",
+      "published": "2026-12-03T09:19:22+00:00",
+      "published_ts": 1796289562,
+      "wm-received": "2026-12-03T09:19:29Z",
+      "wm-id": 2059746,
+      "wm-source": "https://social.omgmog.net/2026/ive-finished-unifying-the-design-of-my",
+      "wm-target": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-protocol": "webmention",
+      "syndication": [
+        "https://indieweb.social/@omgmog/117721632811821488"
+      ],
+      "content": {
+        "html": "<p>I've finished unifying the design of my sites. The blog now has categories, a Start here page instead of a list of recent posts, and better signposting on every post.</p>\n\n<p><a href=\"https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/\" class=\"u-mention-of\">https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/</a> <a href=\"https://social.omgmog.net/tag/indieweb\" class=\"p-category\">#indieweb</a></p>",
+        "text": "I've finished unifying the design of my sites. The blog now has categories, a Start here page instead of a list of recent posts, and better signposting on every post.\n\nhttps://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/ #indieweb"
+      },
+      "mention-of": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-property": "mention-of",
+      "wm-private": false,
+      "sort_date": "2026-12-03T09:19:22+00:00",
+      "_author_key": "c9c9fba9ad06aea2",
+      "_own": true
+    },
+    {
+      "type": "entry",
+      "url": "https://indieweb.social/@omgmog/117721632811821488#favorited-by-111335228917281008",
+      "published": null,
+      "wm-received": "2026-12-03T09:45:37Z",
+      "wm-id": 2059760,
+      "wm-source": "https://brid.gy/like/mastodon/@omgmog@indieweb.social/117721632811821488/111335228917281008",
+      "wm-target": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-property": "like-of",
+      "wm-private": false,
+      "sort_date": "2026-12-03T09:45:37Z",
+      "_author_key": "8780d58a694795eb"
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Dale Mellorʼs Blog UK Recreational maths and computing, sci-fi reading and writing, appreciation of fine art and planet Earth. A circular spacecraft, grey with a purple ring around it, hurtling through space. https://khleedril.org/blog https://khleedril.org/gpg-key",
+        "url": ""
+      },
+      "url": "https://khleedril.org/blog/comment/srvpxl.html",
+      "published": "2026-12-03T10:26:18",
+      "published_ts": 1796293578,
+      "wm-received": "2026-12-03T10:26:19Z",
+      "wm-id": 2059787,
+      "wm-source": "https://khleedril.org/blog/comment/srvpxl.html",
+      "wm-target": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-protocol": "webmention",
+      "content": {
+        "html": "<p>Excellent article, full of good ideas.</p>\n\n<p>I already show 'nearby' articles to each one on my blog by listing ones with similar tags in the side-bar. But the idea of grouping them on the index page according to tag density, thus producing 'topics', is a great idea which I will surely implement myself sometime soon. The need for this occurs as the historical list of blog posts becomes too long, and rolling the list up by years just loses content from the index, as you say.</p>\n\n<p>Thanks for the great inspiration!</p>\n\n      <a class=\"u-in-reply-to\" href=\"https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/\"></a>",
+        "text": "Excellent article, full of good ideas.\n\nI already show 'nearby' articles to each one on my blog by listing ones with similar tags in the side-bar. But the idea of grouping them on the index page according to tag density, thus producing 'topics', is a great idea which I will surely implement myself sometime soon. The need for this occurs as the historical list of blog posts becomes too long, and rolling the list up by years just loses content from the index, as you say.\n\nThanks for the great inspiration!"
+      },
+      "in-reply-to": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-property": "in-reply-to",
+      "wm-private": false,
+      "sort_date": "2026-12-03T10:26:18",
+      "_author_key": "e3b0c44298fc1c14"
+    },
+    {
+      "type": "entry",
+      "url": "https://indieweb.social/@omgmog/117721632811821488#favorited-by-112139583179141854",
+      "published": null,
+      "wm-received": "2026-12-03T12:31:17Z",
+      "wm-id": 2059806,
+      "wm-source": "https://brid.gy/like/mastodon/@omgmog@indieweb.social/117721632811821488/112139583179141854",
+      "wm-target": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-property": "like-of",
+      "wm-private": false,
+      "sort_date": "2026-12-03T12:31:17Z",
+      "_author_key": "8827064151644786"
+    },
+    {
+      "type": "entry",
+      "url": "https://indieweb.social/@omgmog/117721632811821488#favorited-by-110987867886178507",
+      "published": null,
+      "wm-received": "2026-12-03T21:04:43Z",
+      "wm-id": 2059929,
+      "wm-source": "https://brid.gy/like/mastodon/@omgmog@indieweb.social/117721632811821488/110987867886178507",
+      "wm-target": "https://blog.omgmog.net/post/redesigning-the-blog-around-how-people-arrive/",
+      "wm-property": "like-of",
+      "wm-private": false,
+      "sort_date": "2026-12-03T21:04:43Z",
+      "_author_key": "4bb1a89da161cac6"
+    }
   ]
 }
