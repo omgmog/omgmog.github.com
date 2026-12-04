@@ -155,13 +155,14 @@ layout: core
               {% for m in g_items %}
                 {% assign like_url = m.url | default: m["wm-source"] %}
                 {% assign like_domain = like_url | remove_first: "https://" | remove_first: "http://" | split: "/" | first %}
-                {% assign like_name = m.author.name | default: like_domain %}
+                {% assign like_someone = "Someone on " | append: like_domain %}
+                {% assign like_name = m.author.name | default: like_someone %}
                 {% assign like_own = m._own %}
                 {% for d in site.data.webmention_policy.own_markers %}
                   {% if m.author.url contains d or m["wm-source"] contains d %}{% assign like_own = true %}{% endif %}
                 {% endfor %}
                 {% if like_own %}{% assign like_name = site.author.name %}{% endif %}
-                <li title="{{ like_name }}" data-own="{% if like_own %}1{% endif %}">{% include posts/discussion-avatar.html name=like_name is_author=like_own extra_class="discussion-avatar--sm" %}</li>
+                <li title="{{ like_name }}" data-key="{{ m._author_key }}" data-own="{% if like_own %}1{% endif %}">{% include posts/discussion-avatar.html name=like_name hue_key=m._author_key is_author=like_own extra_class="discussion-avatar--sm" %}</li>
               {% endfor %}
             </ul>
             {% endif %}

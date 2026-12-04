@@ -139,10 +139,15 @@
     if ((m["wm-source"] || "").includes("brid.gy") || url.includes("mastodon") || url.includes("indieweb.social")) return "mastodon";
     return "website";
   }
-  const avatar = (name, isAuthor, extra = "") =>
+  // Mirrors the build: over-long names are scraped h-card bios, so show "Someone on <domain>". The avatar
+  // colour follows the author, not the name; the build stores a hashed _author_key, here the raw value
+  // stands in, so a new reply's colour may shift once the next build stores its key.
+  const authorName = (m) => (m.author?.name && m.author.name.length <= 60 ? m.author.name : `Someone on ${hostOf(m.url || m["wm-source"])}`);
+  const authorKey = (m) => m._author_key || [m.author?.url, m.author?.name, m.url, m["wm-source"]].find(Boolean);
+  const avatar = (name, isAuthor, extra = "", key = "") =>
     isAuthor
       ? `<span class="discussion-avatar discussion-avatar--author ${extra}"><img src="${esc(d.avatar)}" alt="" width="36" height="36"></span>`
-      : `<span class="discussion-avatar ${extra}" style="background: hsl(${hue(name)}, 55%, 40%)">${esc(initials(name))}</span>`;
+      : `<span class="discussion-avatar ${extra}" style="background: hsl(${hue(key || name)}, 55%, 40%)">${esc(initials(name))}</span>`;
   const byline = ({ name, url, isAuthor, platform, label, date, dateUrl }) =>
     `<p class="discussion-item__byline">` +
     (url ? `<a href="${esc(url)}" rel="nofollow" class="discussion-item__name">${esc(name)}</a>` : `<span class="discussion-item__name">${esc(name)}</span>`) +
@@ -156,7 +161,7 @@
     const date = m.published || m["wm-received"];
     const domain = hostOf(url);
     const isAuthor = own(m);
-    const name = isAuthor ? AUTHOR : m.author?.name || domain;
+    const name = isAuthor ? AUTHOR : authorName(m);
     const platform = platformOf(m, url);
     const prop = m["wm-property"];
 
@@ -180,7 +185,7 @@
       : html && html.length <= 1000
         ? sanitize(html)
         : paragraphs(truncate(m.content?.text));
-    return `<li class="discussion-item${isAuthor ? " discussion-item--author" : ""}" data-platform="${platform}">${avatar(name, isAuthor)}` +
+    return `<li class="discussion-item${isAuthor ? " discussion-item--author" : ""}" data-platform="${platform}">${avatar(name, isAuthor, "", authorKey(m))}` +
       `<div class="discussion-item__body">${byline({ name, url: m.author?.url || url, isAuthor, platform, label: domain, date: fmtDate(date), dateUrl: url })}` +
       `<div class="discussion-item__content">${body}</div></div></li>`;
   }
@@ -205,7 +210,7 @@
   const people = Object.fromEntries(TYPES.map((t) => [t.prop, []]));
   root.querySelectorAll(".reaction-group").forEach((g) => {
     g.querySelectorAll(".reaction-group__people li").forEach((li) =>
-      people[g.dataset.type]?.push({ name: li.title, own: li.dataset.own === "1" }),
+      people[g.dataset.type]?.push({ name: li.title, key: li.dataset.key, own: li.dataset.own === "1" }),
     );
   });
 
@@ -218,7 +223,7 @@
       if (!total) return "";
       return `<div class="reaction-group" data-type="${t.prop}"><span class="reaction-group__count"><svg aria-hidden="true"><use href="#${t.icon}"/></svg> ${total} ${t.noun}${total === 1 ? "" : "s"}</span>` +
         (list.length
-          ? `<ul class="reaction-group__people" role="list">${list.map((p) => `<li title="${esc(p.name)}" data-own="${p.own ? 1 : ""}">${avatar(p.name, p.own, "discussion-avatar--sm")}</li>`).join("")}</ul>`
+          ? `<ul class="reaction-group__people" role="list">${list.map((p) => `<li title="${esc(p.name)}" data-key="${esc(p.key)}" data-own="${p.own ? 1 : ""}">${avatar(p.name, p.own, "discussion-avatar--sm", p.key)}</li>`).join("")}</ul>`
           : "") +
         `</div>`;
     }).join("");
@@ -310,7 +315,7 @@
           counts[key] = (counts[key] || 0) + 1;
           if (mode(m) === "full") {
             const mine = own(m);
-            people[prop].push({ name: mine ? AUTHOR : m.author?.name || hostOf(m.url || m["wm-source"]), own: mine });
+            people[prop].push({ name: mine ? AUTHOR : authorName(m), key: authorKey(m), own: mine });
           }
           newWm.push(m);
         } else if (["in-reply-to", "mention-of"].includes(prop) || sharedLink(m)) {

@@ -6,7 +6,8 @@
   {% assign mention_url = item.url | default: item["wm-source"] %}
   {% assign mention_date = item.published | default: item["wm-received"] %}
   {% assign domain = mention_url | remove_first: "https://" | remove_first: "http://" | split: "/" | first %}
-  {% assign author_name = item.author.name | default: domain %}
+  {% assign someone = "Someone on " | append: domain %}
+  {% assign author_name = item.author.name | default: someone %}
   {% assign author_url = item.author.url | default: mention_url %}
   {% assign is_author = false %}
   {% for d in author_domains %}
@@ -52,7 +53,7 @@
   {% else %}
     {% assign mention_date_fmt = mention_date | date: "%-d %B %Y" %}
     <li class="discussion-item{% if is_author %} discussion-item--author{% endif %}" data-platform="{{ platform }}">
-      {% include posts/discussion-avatar.html name=author_name is_author=is_author %}
+      {% include posts/discussion-avatar.html name=author_name hue_key=item._author_key is_author=is_author %}
       <div class="discussion-item__body">
         {% include posts/discussion-byline.html name=author_name author_url=author_url is_author=is_author platform=platform type_label=domain date=mention_date_fmt date_url=mention_url %}
         {% assign html_size = item.content.html | size %}
@@ -79,7 +80,7 @@
   {% assign issue_label = "GitHub issue #" | append: issue_number %}
   {% assign created_fmt = item.created_at | date: "%-d %B %Y" %}
   <li class="discussion-item{% if is_author %} discussion-item--author{% endif %}" data-platform="github">
-    {% include posts/discussion-avatar.html name=author_name is_author=is_author %}
+    {% include posts/discussion-avatar.html name=author_name hue_key=item._author_key is_author=is_author %}
     <div class="discussion-item__body">
       {% include posts/discussion-byline.html name=author_name author_url=item.user.html_url is_author=is_author platform="github" type_label=issue_label date=created_fmt date_url=item.html_url %}
       <div class="discussion-item__content">{{ item.body | markdownify }}</div>

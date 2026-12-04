@@ -143,8 +143,7 @@ module Jekyll
           return "someone on #{WebmentionPolicy.host_label(mention)}"
         end
         if name.nil? || name.empty?
-          source = mention["wm-source"] || ""
-          begin; URI.parse(source).host; rescue; source; end
+          "someone on #{WebmentionPolicy.host_label(mention)}"
         else
           name
         end
