@@ -127,8 +127,8 @@ module WebmentionPolicy
   # across alternate URLs) without keeping their profile URL around.
   def author_key(mention)
     return mention["_author_key"] if mention["_author_key"]
-    raw = mention.dig("author", "url") || mention.dig("author", "name") ||
-          mention["url"] || mention["wm-source"]
+    raw = [mention.dig("author", "url"), mention.dig("author", "name"),
+           mention["url"], mention["wm-source"]].find { |v| !v.to_s.empty? }
     raw && Digest::SHA256.hexdigest(raw.to_s)[0, 16]
   end
 
@@ -141,7 +141,11 @@ module WebmentionPolicy
     mention["_own"] = true if own?(mention)
 
     if mode(mention) == "full"
-      mention["author"].delete("photo") if mention["author"].is_a?(Hash)
+      if mention["author"].is_a?(Hash)
+        mention["author"].delete("photo")
+        # ponytail: a name this long is a scraped h-card bio, not a name; templates fall back to the domain
+        mention["author"].delete("name") if mention["author"]["name"].to_s.length > 60
+      end
     else
       mention.select! { |k, _| KEEP_KEYS.include?(k) }
     end

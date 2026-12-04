@@ -55,7 +55,7 @@
         "canonical": "https://minutestomidnight.co.uk/blog/indieweb-and-webmentions-for-my-static-site/"
       },
       "sort_date": "2022-05-16T12:47:30+02:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "57e5ad0f17ea37a8"
     },
     {
       "type": "entry",
@@ -105,7 +105,7 @@
         "canonical": "https://brainbaking.com/notes/2022/04/29h13m30s38/"
       },
       "sort_date": "2022-04-29T13:30:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "1d7a1dabeed11c37"
     },
     {
       "type": "entry",
@@ -849,7 +849,7 @@
         "canonical": "https://lordmatt.co.uk/technology/the-internet/all-the-active-sites-using-webmention-that-i-find-so-far-may-2022/"
       },
       "sort_date": "2022-05-22T10:10:46Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "0505323c7fd5f630"
     },
     {
       "type": "entry",
@@ -962,7 +962,7 @@
         "canonical": "https://lordmatt.co.uk/technology/the-internet/all-the-active-indieweb-sites-i-have-found-so-far-june-2022/"
       },
       "sort_date": "2022-06-24T07:26:21Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "f200b11b5c42bb23"
     },
     {
       "type": "entry",
@@ -985,7 +985,7 @@
         "canonical": "https://lordmatt.co.uk/technology/the-internet/all-the-active-sites-using-webmention-that-i-found-so-far-march-2024/"
       },
       "sort_date": "2024-03-08T11:21:31Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "7b834110abbf0926"
     }
   ],
   "/post/a-bit-of-a-bodge-to-make-massive-emoji/": [
@@ -2598,7 +2598,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2022-08-26T22:18:40Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "d12c302f8b4e0493"
     }
   ],
   "/reviews/review-the-revo-k101-plus/": [
@@ -2619,7 +2619,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2021-09-05T13:24:58Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "b592da4c49e82fd7"
     }
   ],
   "/webmention-tests/": [
@@ -2928,7 +2928,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-01-18T19:16:31Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "bc492f65ed4003fa"
     },
     {
       "type": "entry",
@@ -2984,7 +2984,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-04-19T21:28:52-04:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "552b6234dffc91c9"
     }
   ],
   "/post/why-cant-i-read-this-picture-book/": [
@@ -3085,7 +3085,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-03-22T12:34:59-04:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "7d764aad966b218a"
     }
   ],
   "/post/plugins-instead-of-patches/": [
@@ -3336,7 +3336,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-03-23T11:38:54-04:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "5d270ed5f8390324"
     }
   ],
   "/post/why-vendor-prefixes-are-still-in-your-css/": [
@@ -3598,7 +3598,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-03-28T21:30:31-04:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "8415fa63aec0906e"
     }
   ],
   "/post/downloading-google-takeout-to-a-nas/": [
@@ -3653,7 +3653,7 @@
         "canonical": "https://www.thefulcrum.dev/the-programmers-fulcrum-10-april-2026/"
       },
       "sort_date": "2026-04-10T09:29:23Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "d022f6158291c545"
     },
     {
       "type": "entry",
@@ -4263,7 +4263,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-06-25T05:38:43+00:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "7b6972fd4c4becf0"
     },
     {
       "type": "entry",
@@ -4276,7 +4276,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-06-25T09:10:43+00:00",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "14e8599cb97d4400"
     },
     {
       "type": "entry",
@@ -5039,7 +5039,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-09-06T08:57:19Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "420562dd3670ab6b"
     }
   ],
   "/post/progress-of-progress-bars/": [
@@ -5192,7 +5192,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-09-06T08:56:12Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "b76999cada759aad"
     }
   ],
   "/lwal/week-29/": [
@@ -5338,7 +5338,7 @@
         "canonical": "https://themorningnews.org/behind-the-wheel/"
       },
       "sort_date": "2026-08-06T15:46:12Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "62efb6c8b0058d6d"
     }
   ],
   "/post/hidizs-ap30-music-boy/": [
@@ -5444,7 +5444,7 @@
         "canonical": "https://averagetechnerds.com/hidizs-ap30-music-boy/"
       },
       "sort_date": "2026-10-15T21:15:51Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "26d0da1a77a017df"
     }
   ],
   "/lwal/week-33/": [
@@ -5554,7 +5554,7 @@
       "wm-property": "mention-of",
       "wm-private": false,
       "sort_date": "2026-09-06T08:54:37Z",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "42b2c746dc90a863"
     }
   ],
   "/post/androids-24-hour-sideloading-wall/": [
@@ -6077,7 +6077,7 @@
       "wm-property": "in-reply-to",
       "wm-private": false,
       "sort_date": "2026-12-03T10:26:18",
-      "_author_key": "e3b0c44298fc1c14"
+      "_author_key": "ba2caab43e2b7a5c"
     },
     {
       "type": "entry",
