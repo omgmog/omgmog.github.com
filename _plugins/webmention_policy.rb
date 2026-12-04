@@ -143,7 +143,7 @@ module WebmentionPolicy
     if mode(mention) == "full"
       if mention["author"].is_a?(Hash)
         mention["author"].delete("photo")
-        # ponytail: a name this long is a scraped h-card bio, not a name; templates fall back to the domain
+        # A name this long is a scraped h-card bio, not a name; templates fall back to the domain
         mention["author"].delete("name") if mention["author"]["name"].to_s.length > 60
       end
     else
