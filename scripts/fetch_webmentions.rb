@@ -2,20 +2,12 @@
 require 'net/http'
 require 'json'
 require 'uri'
+require 'yaml'
 
 MORRIS_BASE = 'https://wm.omgmog.net/morris/data'
 OUTPUT_FILE = File.join(__dir__, '..', '_data', 'webmentions.json')
 
-BLOCKED_DOMAINS = %w[
-  beatonma.org
-  muo.blogs.web.id
-  ar.eastspace.net
-  www.noise.my.id
-  x.svenger.de
-  z.kdrama.my.id
-  io-max.one
-  www.howtobuildclub.com
-].freeze
+BLOCKED_DOMAINS = YAML.load_file(File.join(__dir__, '..', '_data', 'webmention_policy.yml')).fetch('blocked_domains').freeze
 
 def fetch_json(url)
   uri = URI(url)
@@ -113,7 +105,7 @@ index.each do |path, hashes|
     m = fetch_json("#{MORRIS_BASE}/mentions/#{hash}.json")
     next unless m
     source_domain = URI.parse(m['wm-source'] || '').host rescue nil
-    next if source_domain && BLOCKED_DOMAINS.include?(source_domain)
+    next if source_domain && BLOCKED_DOMAINS.any? { |d| source_domain == d || source_domain.end_with?(".#{d}") } # subdomains too: chatgpt.site pages get random ones
     enrich_lemmy_mention(m, lemmy_post_cache)
     enrich_lobsters_mention(m, lobsters_post_cache)
     m['sort_date'] = m['published'] || m['wm-received'] || ''

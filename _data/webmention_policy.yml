@@ -26,6 +26,19 @@ silo_hosts:
   - lobste.rs
   - indieweb.social
 
+# Spam: mentions whose source is one of these hosts (or a subdomain) are never
+# stored and never shown. Read by scripts/fetch_webmentions.rb and the refresh script.
+blocked_domains:
+  - beatonma.org
+  - muo.blogs.web.id
+  - ar.eastspace.net
+  - www.noise.my.id
+  - x.svenger.de
+  - z.kdrama.my.id
+  - io-max.one
+  - www.howtobuildclub.com
+  - chatgpt.site
+
 # Status URL paths on fediverse servers (Mastodon, GoToSocial, Lemmy). Matched
 # against the whole path, with an optional trailing slash.
 fediverse_path: '@[^/]+/(?:statuses/)?(?:\d+|[0-9A-HJKMNP-TV-Z]{26})|users/[^/]+/statuses/\d+|post/\d+|comment/\d+'

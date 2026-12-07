@@ -36,6 +36,8 @@
   const SILO = policy.silo_hosts;
   const REACTIONS = policy.reactions;
   const FEDI = new RegExp(`^/(?:${policy.fediverse_path})/?$`);
+  const BLOCKED = policy.blocked_domains;
+  const blocked = (m) => { const h = hostOf(m["wm-source"] || m.url); return BLOCKED.some((d) => h === d || h.endsWith("." + d)); };
   const ALLOWED = new Set(policy.allowed_tags);
   const SAFE_URL = new RegExp(`^(?:${policy.safe_url})`, "i");
 
@@ -266,7 +268,7 @@
     const q = targets.map((t) => `target[]=${encodeURIComponent(t)}`).join("&");
     const r = await fetch(`https://webmention.io/api/mentions.jf2?${q}&per-page=1000`, { cache: "no-store" });
     if (!r.ok) throw new Error("webmention.io " + r.status);
-    return (await r.json()).children || [];
+    return ((await r.json()).children || []).filter((m) => !blocked(m));
   }
   async function fetchComments() {
     if (!issue) return [];

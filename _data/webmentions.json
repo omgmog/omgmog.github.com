@@ -3629,35 +3629,6 @@
       "sort_date": "2026-04-09T10:32:11+00:00",
       "_author_key": "c9c9fba9ad06aea2",
       "_own": true
-    },
-    {
-      "type": "entry",
-      "author": {
-        "type": "card",
-        "name": "Photo Clean team",
-        "url": "https://three-minute-tools.russet-pike-8293.chatgpt.site/photo-clean/"
-      },
-      "url": "https://three-minute-tools.russet-pike-8293.chatgpt.site/photo-clean/share-a-takeout-photo/",
-      "published": "2026-12-05T00:00:00",
-      "published_ts": 1796428800,
-      "wm-received": "2026-12-05T23:18:34Z",
-      "wm-id": 2061012,
-      "wm-source": "https://three-minute-tools.russet-pike-8293.chatgpt.site/photo-clean/share-a-takeout-photo/",
-      "wm-target": "https://blog.omgmog.net/post/downloading-google-takeout-to-a-nas/",
-      "wm-protocol": "webmention",
-      "name": "Sharing a photo after a Google Takeout backup",
-      "content": {
-        "html": "<h2>Keep the archive together</h2>\n        <p>Once the export is on the NAS, keep the original images and accompanying JSON together. The operating system may set a new file modification date when you download a photo, while the captured timestamp is still embedded in the photo. Google Photos can also put additional information in a separate JSON file. Save both so that a later import has access to the originals and the extra information. <a href=\"https://support.google.com/accounts/answer/3024190?hl=en\">Google’s explanation of exported photo metadata</a>.</p>\n        <h2>Make a copy for sharing</h2>\n        <p>When sharing one picture from the archive, create the copy outside your archive folder. Check what the picture shows as well as its metadata. A street sign, house number or landmark can reveal a location even when a copy carries no GPS tag.</p>\n        <h2>Export one image in the browser</h2>\n        <p>We built <a href=\"https://three-minute-tools.russet-pike-8293.chatgpt.site/photo-clean/?src=partner\">Photo Clean</a> for this last step. It opens one still JPEG, PNG or WebP and makes a JPEG or PNG copy without carrying over common camera, location or author tags. The file stays on your device. The encoder can add color or resolution tags, and larger images may be resized. Keep the original and its JSON for your archive.</p>",
-        "text": "Keep the archive together\n        Once the export is on the NAS, keep the original images and accompanying JSON together. The operating system may set a new file modification date when you download a photo, while the captured timestamp is still embedded in the photo. Google Photos can also put additional information in a separate JSON file. Save both so that a later import has access to the originals and the extra information. Google’s explanation of exported photo metadata.\n        Make a copy for sharing\n        When sharing one picture from the archive, create the copy outside your archive folder. Check what the picture shows as well as its metadata. A street sign, house number or landmark can reveal a location even when a copy carries no GPS tag.\n        Export one image in the browser\n        We built Photo Clean for this last step. It opens one still JPEG, PNG or WebP and makes a JPEG or PNG copy without carrying over common camera, location or author tags. The file stays on your device. The encoder can add color or resolution tags, and larger images may be resized. Keep the original and its JSON for your archive."
-      },
-      "in-reply-to": "https://blog.omgmog.net/post/downloading-google-takeout-to-a-nas/",
-      "wm-property": "in-reply-to",
-      "wm-private": false,
-      "rels": {
-        "canonical": "https://three-minute-tools.russet-pike-8293.chatgpt.site/photo-clean/share-a-takeout-photo/"
-      },
-      "sort_date": "2026-12-05T00:00:00",
-      "_author_key": "bfdbc7ffa8512d36"
     }
   ],
   "/post/baking-webmentions-into-the-build/": [
