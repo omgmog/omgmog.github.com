@@ -10,8 +10,10 @@ services:
       - ../assets/js:/site/assets/js:ro
       - ../assets/images:/site/assets/images:ro
       - bundle-cache:/usr/local/bundle
+      - ../theme:/theme:ro
     environment:
       - JEKYLL_ENV=development
+      - THEME_PATH=/theme
       - JEKYLL_GITHUB_TOKEN=${JEKYLL_GITHUB_TOKEN}
     command: bash /site/docker-entrypoint.sh
 volumes:

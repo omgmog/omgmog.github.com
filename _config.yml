@@ -24,7 +24,7 @@ collections:
     permalink: /:collection/:title/
   lwal:
     output: true
-    permalink: /:collection/:title/
+    permalink: /:collection/:year/:title/   # week numbers restart each year
 # "Mentioned elsewhere on this site" (see _plugins/backlinks.rb for the options).
 backlinks:
   url: "https://blog.omgmog.net"             # not site.url, which `jekyll serve` rewrites to localhost
@@ -52,6 +52,11 @@ defaults:
       layout: post
       category: lwal
       content_type: article
+  - scope:
+      path: "_lwal/2026"   # 2026 predates the year in the URL; keep /lwal/week-N/
+      type: "lwal"
+    values:
+      permalink: /:collection/:title/
   - scope:
       type: "pages"
     values:
