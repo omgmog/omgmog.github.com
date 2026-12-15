@@ -38,6 +38,8 @@ blocked_domains:
   - io-max.one
   - www.howtobuildclub.com
   - chatgpt.site
+  - betterthanhtml.com # Codex-written replies pitching a product (Dec 2026)
+  - njump.me # same Codex automation, via nostr
 
 # Status URL paths on fediverse servers (Mastodon, GoToSocial, Lemmy). Matched
 # against the whole path, with an optional trailing slash.
