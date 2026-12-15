@@ -31,9 +31,10 @@ module Jekyll
     def self.images_to_urls(input, site_url)
       return input unless input
       input.gsub(/<img[^>]+src=["']([^"']+)["'][^>]*>/i) do
-        url = $1
+        tag, url = $&, $1
         url = "#{site_url}#{url}" if url.start_with?('/')
-        "\n[IMAGE: #{url}]\n"
+        alt = (tag[/\balt="([^"]*)"/i, 1] || tag[/\balt='([^']*)'/i, 1]).to_s.strip
+        alt.empty? ? "\n[IMAGE: #{url}]\n" : "\n<p>[IMAGE: #{url}<br>#{alt}]</p>\n"
       end
     end
 
@@ -51,6 +52,20 @@ module Jekyll
         url, text = $1, $2.strip
         url = "#{site_url}#{url}" if url.start_with?('/')
         text.downcase == url.downcase ? text : "#{text} (#{url})"
+      end
+    end
+
+    # RFC-style numbered headings ("1.", "1.1."), underlined with - ~ . by depth
+    def self.headings_to_markers(input)
+      return input unless input
+      counters = []
+      input.gsub(/<h([1-6])[^>]*>(.*?)<\/h\1>/im) do
+        depth = [$1.to_i - 1, 1].max
+        counters = counters.first(depth)
+        counters[depth - 1] = (counters[depth - 1] || 0) + 1
+        title = "#{counters.map { |n| n || 1 }.join('.')}. #{$2.strip}"
+        width = [CGI.unescapeHTML(title.gsub(/<[^>]+>/, '')).length, 80].min
+        "\n<p>#{title}<br>#{%w[- ~ .][[depth - 1, 2].min] * width}</p>\n"
       end
     end
 
@@ -90,6 +105,7 @@ module Jekyll
       body = images_to_urls(body, site_url)
       body = svgs_to_placeholders(body)
       body = unwrap_links(body, site_url)
+      body = headings_to_markers(body)
       body = to_plain(body)
       body = wrap_lines(body)
       body = collapse_blank_lines(body)
