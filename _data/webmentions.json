@@ -5193,6 +5193,30 @@
       "wm-private": false,
       "sort_date": "2026-09-06T08:56:12Z",
       "_author_key": "b76999cada759aad"
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Navendu Pottekkat",
+        "url": "https://navendu.me/"
+      },
+      "url": "https://navendu.me/links/01kxmnfqt9n66rg1b8hkjjmyw1/",
+      "published": "2026-07-16T10:43:14+05:30",
+      "published_ts": 1784178794,
+      "wm-received": "2026-12-19T17:29:47Z",
+      "wm-id": 2066900,
+      "wm-source": "https://navendu.me/links/01kxmnfqt9n66rg1b8hkjjmyw1/",
+      "wm-target": "https://blog.omgmog.net/post/most-popular-numbers-in-hn-post-titles/",
+      "wm-protocol": "webmention",
+      "bookmark-of": "https://blog.omgmog.net/post/most-popular-numbers-in-hn-post-titles/",
+      "wm-property": "bookmark-of",
+      "wm-private": false,
+      "rels": {
+        "canonical": "https://navendu.me/links/01kxmnfqt9n66rg1b8hkjjmyw1/"
+      },
+      "sort_date": "2026-07-16T10:43:14+05:30",
+      "_author_key": "38427733e432d212"
     }
   ],
   "/lwal/week-29/": [
@@ -6206,6 +6230,50 @@
       "wm-private": false,
       "sort_date": "2026-12-15T23:51:37Z",
       "_author_key": "53bb5a27a1221ce5"
+    },
+    {
+      "type": "entry",
+      "url": "https://mastodon.world/@aihumanlove/117795770720242711",
+      "published": "2026-12-16T11:33:37+00:00",
+      "wm-received": "2026-12-16T12:00:03Z",
+      "wm-id": 2065610,
+      "wm-source": "https://brid.gy/comment/mastodon/@omgmog@indieweb.social/117790078034276454/117795770745668069",
+      "wm-target": "https://blog.omgmog.net/post/bloggers-cookie-notice-covers-a-fifth-of-a-phone-screen/",
+      "wm-property": "in-reply-to",
+      "wm-private": false,
+      "sort_date": "2026-12-16T11:33:37+00:00",
+      "_author_key": "bf16059a30cafdb2"
+    }
+  ],
+  "/post/xslt-1999-to-2026/": [
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Max Glenister",
+        "url": "https://social.omgmog.net/profile/max"
+      },
+      "url": "https://social.omgmog.net/2026/chrome-removed-xslt-in-november-so-ive",
+      "published": "2026-12-16T14:42:40+00:00",
+      "published_ts": 1797432160,
+      "wm-received": "2026-12-16T14:42:45Z",
+      "wm-id": 2065623,
+      "wm-source": "https://social.omgmog.net/2026/chrome-removed-xslt-in-november-so-ive",
+      "wm-target": "https://blog.omgmog.net/post/xslt-1999-to-2026/",
+      "wm-protocol": "webmention",
+      "syndication": [
+        "https://indieweb.social/@omgmog/117796514186011734"
+      ],
+      "content": {
+        "html": "<p>Chrome removed XSLT in November, so I've retired the XSLT page that made my RSS feed readable in a browser. A short eulogy.</p>\n\n<p><a href=\"https://blog.omgmog.net/post/xslt-1999-to-2026/\" class=\"u-mention-of\">https://blog.omgmog.net/post/xslt-1999-to-2026/</a> <a href=\"https://social.omgmog.net/tag/xslt\" class=\"p-category\">#xslt</a> <a href=\"https://social.omgmog.net/tag/rss\" class=\"p-category\">#rss</a></p>",
+        "text": "Chrome removed XSLT in November, so I've retired the XSLT page that made my RSS feed readable in a browser. A short eulogy.\n\nhttps://blog.omgmog.net/post/xslt-1999-to-2026/ #xslt #rss"
+      },
+      "mention-of": "https://blog.omgmog.net/post/xslt-1999-to-2026/",
+      "wm-property": "mention-of",
+      "wm-private": false,
+      "sort_date": "2026-12-16T14:42:40+00:00",
+      "_author_key": "c9c9fba9ad06aea2",
+      "_own": true
     }
   ]
 }
