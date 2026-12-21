@@ -3,6 +3,9 @@ title: Redesigning the blog around how people arrive
 tags: [site-related, design, indieweb]
 category: blog
 comments_issue: 179
+syndication:
+  - https://indieweb.social/@omgmog/117721632811821488
+  - https://social.omgmog.net/2026/ive-finished-unifying-the-design-of-my
 ---
 
 It's been about a month since I unified the design of my sites, and I'm only now writing it up. [My main domain](https://omgmog.net), [this blog](https://blog.omgmog.net), and [my social feed site](https://social.omgmog.net) now share one design. I last had a go at this in 2022, and progress stalled for one reason or another, so it's nice to say it's finished. The difference this time was designing all three together, instead of building one and trying to make the other two match it.

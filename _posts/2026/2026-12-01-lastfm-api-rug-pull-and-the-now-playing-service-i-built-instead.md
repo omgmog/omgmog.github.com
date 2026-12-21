@@ -3,6 +3,9 @@ title: Last.fm's API rug pull, and the now-playing service I built instead
 tags: [lastfm, spotify, indieweb, self-hosting]
 category: tools
 comments_issue: 178
+syndication:
+  - https://indieweb.social/@omgmog/117710602758521964
+  - https://social.omgmog.net/2026/lastfms-api-goes-behind-a-pro-subscription
 ---
 
 From today, Last.fm is putting most of its API behind a Pro subscription. That includes `user.getRecentTracks`, which is what the track card on my [/now page](/now) has been using.

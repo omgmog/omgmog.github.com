@@ -3,6 +3,9 @@ title: Blogger's cookie notice covers a fifth of a phone screen
 category: design
 tags: [ux, design, web-development]
 comments_issue: 180
+syndication:
+  - https://indieweb.social/@omgmog/117790078034276454
+  - https://social.omgmog.net/2026/i-used-to-close-any-blogger-blog
 ---
 
 Most of the blogs I read these days come from [small web](/post/finding-the-small-web-in-a-loud-internet/) lists, and a lot of them are on Blogger. Open one on my phone and there's often a grey cookie notice across the top. I used to close the tab. I never tapped "Got it". I just left.
