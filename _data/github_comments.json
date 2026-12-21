@@ -991,7 +991,34 @@
   },
   "174": {
     "state": "open",
-    "comments": []
+    "comments": [
+      {
+        "id": 7905611095,
+        "user": {
+          "login": "Dagh85",
+          "avatar_url": "https://avatars.githubusercontent.com/u/371747670?v=4",
+          "html_url": "https://github.com/Dagh85"
+        },
+        "body": "Hi! Just wanted to share some feedback: I tested **HU15** (`hu.hu15`) on my **2019 Honda HR-V** and it works really well! Thanks for building this.\n\nA couple of quick notes from my setup:\n- **Honda Permissions:** I was a bit confused about how to configure the exact permissions for the app, so I just added the process name (`hu.hu15`) and left the settings as you suggested and worked! \n- **Feature Request – Key Remapping:** I noticed the built-in *Key tester* in the Advanced menu, which is super useful to see the key codes. Would it be possible to add a **key remapping** option in a future release? I would love to remap my steering wheel controls to `DPAD` / arrow keys (`DPAD_UP`, `DPAD_DOWN`, `DPAD_LEFT`, `DPAD_RIGHT`, `DPAD_CENTER`) so I can navigate through Android Auto menus and apps without using the touchscreen.\n\nThanks again for the great work!\n",
+        "body_html": "<p dir=\"auto\">Hi! Just wanted to share some feedback: I tested <strong>HU15</strong> (<code class=\"notranslate\">hu.hu15</code>) on my <strong>2019 Honda HR-V</strong> and it works really well! Thanks for building this.</p>\n<p dir=\"auto\">A couple of quick notes from my setup:</p>\n<ul dir=\"auto\">\n<li><strong>Honda Permissions:</strong> I was a bit confused about how to configure the exact permissions for the app, so I just added the process name (<code class=\"notranslate\">hu.hu15</code>) and left the settings as you suggested and worked!</li>\n<li><strong>Feature Request – Key Remapping:</strong> I noticed the built-in <em>Key tester</em> in the Advanced menu, which is super useful to see the key codes. Would it be possible to add a <strong>key remapping</strong> option in a future release? I would love to remap my steering wheel controls to <code class=\"notranslate\">DPAD</code> / arrow keys (<code class=\"notranslate\">DPAD_UP</code>, <code class=\"notranslate\">DPAD_DOWN</code>, <code class=\"notranslate\">DPAD_LEFT</code>, <code class=\"notranslate\">DPAD_RIGHT</code>, <code class=\"notranslate\">DPAD_CENTER</code>) so I can navigate through Android Auto menus and apps without using the touchscreen.</li>\n</ul>\n<p dir=\"auto\">Thanks again for the great work!</p>",
+        "created_at": "2026-12-21T08:00:35Z",
+        "html_url": "https://github.com/omgmog/omgmog.github.com/issues/174#issuecomment-7905611095",
+        "sort_date": "2026-12-21T08:00:35Z"
+      },
+      {
+        "id": 7912253555,
+        "user": {
+          "login": "omgmog",
+          "avatar_url": "https://avatars.githubusercontent.com/u/50949?v=4",
+          "html_url": "https://github.com/omgmog"
+        },
+        "body": "@Dagh85 great to hear that it works in your HR-V! \n\nI had started looking at key remapping (that's why the tester exists) but had decided not to pursue it further after I had the skip/volume keys working. If I have some time to test thoroughly I'll see about updating with key remapping at some point.",
+        "body_html": "<p dir=\"auto\"><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/Dagh85/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/Dagh85\">@Dagh85</a> great to hear that it works in your HR-V!</p>\n<p dir=\"auto\">I had started looking at key remapping (that's why the tester exists) but had decided not to pursue it further after I had the skip/volume keys working. If I have some time to test thoroughly I'll see about updating with key remapping at some point.</p>",
+        "created_at": "2026-12-21T12:38:57Z",
+        "html_url": "https://github.com/omgmog/omgmog.github.com/issues/174#issuecomment-7912253555",
+        "sort_date": "2026-12-21T12:38:57Z"
+      }
+    ]
   },
   "175": {
     "state": "open",
