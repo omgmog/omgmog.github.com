@@ -701,7 +701,21 @@
   },
   "142": {
     "state": "open",
-    "comments": []
+    "comments": [
+      {
+        "id": 8185083503,
+        "user": {
+          "login": "vince-kr",
+          "avatar_url": "https://avatars.githubusercontent.com/u/127255790?v=4",
+          "html_url": "https://github.com/vince-kr"
+        },
+        "body": "I love the improved icons. Adding a touch of nuance to trigger users' realisation that the icon doesn't tell the whole story, without taking up more space.",
+        "body_html": "<p dir=\"auto\">I love the improved icons. Adding a touch of nuance to trigger users' realisation that the icon doesn't tell the whole story, without taking up more space.</p>",
+        "created_at": "2026-12-29T12:13:14Z",
+        "html_url": "https://github.com/omgmog/omgmog.github.com/issues/142#issuecomment-8185083503",
+        "sort_date": "2026-12-29T12:13:14Z"
+      }
+    ]
   },
   "143": {
     "state": "open",
