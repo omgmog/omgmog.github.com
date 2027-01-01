@@ -17,5 +17,5 @@ gem "mini_magick", "~> 4.12"  # Image optimization
 if ENV["THEME_PATH"]  # local dev: build against a checkout of the theme (see docker-compose.yml)
   gem "omgmog-theme", path: ENV["THEME_PATH"]
 else
-  gem "omgmog-theme", git: "https://github.com/omgmog/omgmog-theme-jekyll", tag: "v0.1.1"
+  gem "omgmog-theme", git: "https://github.com/omgmog/omgmog-theme-jekyll", tag: "v0.1.2"
 end
